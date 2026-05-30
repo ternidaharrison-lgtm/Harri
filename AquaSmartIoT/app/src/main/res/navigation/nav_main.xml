@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.aquasmart.iot.ui.dashboard.DashboardFragment"
+        android:label="Dashboard">
+        <action
+            android:id="@+id/action_dashboard_to_notifications"
+            app:destination="@id/notificationsFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_history"
+            app:destination="@id/historyFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/esp32Fragment"
+        android:name="com.aquasmart.iot.ui.esp32.ConnectEsp32Fragment"
+        android:label="Connect ESP32" />
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.aquasmart.iot.ui.history.TemperatureHistoryFragment"
+        android:label="History" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.aquasmart.iot.ui.profile.ProfileFragment"
+        android:label="Profile" />
+
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="com.aquasmart.iot.ui.notifications.NotificationsFragment"
+        android:label="Notifications" />
+
+</navigation>
