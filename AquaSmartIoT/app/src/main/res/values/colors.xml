@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Aqua Blue -->
+    <color name="aqua_primary">#0077B6</color>
+    <color name="aqua_primary_dark">#005F8E</color>
+    <color name="aqua_primary_light">#48CAE4</color>
+    <color name="aqua_secondary">#00B4D8</color>
+    <color name="aqua_light">#E0F4FF</color>
+
+    <!-- Dark Blue -->
+    <color name="dark_blue">#03045E</color>
+    <color name="dark_blue_medium">#023E8A</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F0F8FF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F9FF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+
+    <!-- Status Colors -->
+    <color name="status_online">#10B981</color>
+    <color name="status_offline">#EF4444</color>
+    <color name="status_warning">#F59E0B</color>
+
+    <!-- Semantic Colors -->
+    <color name="error">#EF4444</color>
+    <color name="warning">#F59E0B</color>
+    <color name="success">#10B981</color>
+    <color name="info">#3B82F6</color>
+
+    <!-- UI Elements -->
+    <color name="divider">#E5E7EB</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Chart Colors -->
+    <color name="chart_line">#0077B6</color>
+    <color name="chart_fill">#200077B6</color>
+    <color name="chart_high">#EF4444</color>
+    <color name="chart_low">#3B82F6</color>
+    <color name="chart_normal">#10B981</color>
+
+    <!-- Material Theme Colors -->
+    <color name="md_theme_light_primary">#0077B6</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#C8E6FF</color>
+    <color name="md_theme_light_onPrimaryContainer">#001E30</color>
+    <color name="md_theme_light_secondary">#00B4D8</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_background">#F0F8FF</color>
+    <color name="md_theme_light_onBackground">#1A1A2E</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#1A1A2E</color>
+    <color name="md_theme_light_error">#EF4444</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+
+    <!-- Dark Theme Colors -->
+    <color name="md_theme_dark_primary">#48CAE4</color>
+    <color name="md_theme_dark_onPrimary">#003549</color>
+    <color name="md_theme_dark_primaryContainer">#004D67</color>
+    <color name="md_theme_dark_onPrimaryContainer">#C8E6FF</color>
+    <color name="md_theme_dark_secondary">#90E0EF</color>
+    <color name="md_theme_dark_onSecondary">#003544</color>
+    <color name="md_theme_dark_background">#0D1117</color>
+    <color name="md_theme_dark_onBackground">#E6EDF3</color>
+    <color name="md_theme_dark_surface">#161B22</color>
+    <color name="md_theme_dark_onSurface">#E6EDF3</color>
+    <color name="md_theme_dark_error">#FF6B6B</color>
+    <color name="md_theme_dark_onError">#690005</color>
+</resources>
