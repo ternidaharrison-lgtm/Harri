@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Water waves -->
+    <path
+        android:fillColor="#00B4D8"
+        android:pathData="M0,60 Q27,45 54,60 Q81,75 108,60 L108,108 L0,108 Z"/>
+    <path
+        android:fillColor="#0077B6"
+        android:pathData="M0,70 Q27,55 54,70 Q81,85 108,70 L108,108 L0,108 Z"/>
+    <!-- Fish body -->
+    <ellipse
+        android:fillColor="#FFFFFF"
+        android:cx="54"
+        android:cy="48"
+        android:rx="18"
+        android:ry="10"/>
+    <!-- Fish tail -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,48 L26,40 L26,56 Z"/>
+    <!-- Fish eye -->
+    <circle
+        android:fillColor="#0077B6"
+        android:cx="66"
+        android:cy="46"
+        android:r="3"/>
+</vector>

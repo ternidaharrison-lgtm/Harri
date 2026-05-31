@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AquaSmartIoT" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/aqua_primary</item>
+        <item name="colorPrimaryDark">@color/aqua_primary_dark</item>
+        <item name="colorAccent">@color/aqua_primary_light</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/aqua_tertiary</item>
+        <item name="colorOnPrimaryContainer">@color/aqua_primary_dark</item>
+        <item name="colorSecondary">@color/aqua_primary_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorBackground">@color/surface</item>
+        <item name="android:colorBackground">@color/surface</item>
+        <item name="android:statusBarColor">@color/aqua_primary_dark</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.AquaSmartIoT.Auth" parent="Theme.AquaSmartIoT">
+        <item name="android:windowBackground">@color/aqua_primary_dark</item>
+    </style>
+
+    <style name="Theme.AquaSmartIoT.Splash" parent="Theme.AquaSmartIoT">
+        <item name="android:windowBackground">@color/aqua_primary_dark</item>
+        <item name="android:statusBarColor">@color/aqua_primary_dark</item>
+    </style>
+
+    <!-- Card Styles -->
+    <style name="AquaCard" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">@color/card_background</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+
+    <style name="AquaCard.Primary">
+        <item name="cardBackgroundColor">@color/aqua_primary</item>
+    </style>
+
+    <!-- Button Styles -->
+    <style name="AquaButton" parent="Widget.Material3.Button">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="backgroundTint">@color/aqua_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <style name="AquaButton.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="strokeColor">@color/aqua_primary</item>
+        <item name="android:textColor">@color/aqua_primary</item>
+    </style>
+
+    <!-- Text Input Styles -->
+    <style name="AquaTextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeColor">@color/aqua_primary</item>
+        <item name="hintTextColor">@color/aqua_primary</item>
+    </style>
+
+    <!-- Text Styles -->
+    <style name="TextAppearance.AquaSmart.Title" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.AquaSmart.Subtitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.AquaSmart.Temperature" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="android:textColor">@color/aqua_primary</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+    </style>
+</resources>

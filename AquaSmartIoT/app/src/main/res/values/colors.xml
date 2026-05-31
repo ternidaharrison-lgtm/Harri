@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Aqua Blue Palette -->
+    <color name="aqua_primary">#0077B6</color>
+    <color name="aqua_primary_dark">#023E8A</color>
+    <color name="aqua_primary_light">#00B4D8</color>
+    <color name="aqua_secondary">#90E0EF</color>
+    <color name="aqua_tertiary">#CAF0F8</color>
+
+    <!-- Surface Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="surface">#F8FFFE</color>
+    <color name="surface_variant">#E8F4FD</color>
+    <color name="dark_background">#0A1628</color>
+    <color name="dark_surface">#0D2137</color>
+    <color name="dark_surface_variant">#1A3A5C</color>
+
+    <!-- Status Colors -->
+    <color name="status_online">#2ECC71</color>
+    <color name="status_offline">#E74C3C</color>
+    <color name="status_warning">#F39C12</color>
+    <color name="status_normal">#0077B6</color>
+
+    <!-- Temperature Colors -->
+    <color name="temp_cold">#3498DB</color>
+    <color name="temp_normal">#2ECC71</color>
+    <color name="temp_hot">#E74C3C</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#0A1628</color>
+    <color name="text_secondary">#546E7A</color>
+    <color name="text_hint">#90A4AE</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_dark_primary">#ECEFF1</color>
+    <color name="text_dark_secondary">#90A4AE</color>
+
+    <!-- Card Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_dark_background">#0D2137</color>
+    <color name="card_border">#E0F2FE</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#0077B6</color>
+    <color name="gradient_end">#023E8A</color>
+
+    <!-- Material Design 3 -->
+    <color name="md_theme_primary">#0077B6</color>
+    <color name="md_theme_on_primary">#FFFFFF</color>
+    <color name="md_theme_primary_container">#CAF0F8</color>
+    <color name="md_theme_on_primary_container">#001F2A</color>
+    <color name="md_theme_secondary">#4D6272</color>
+    <color name="md_theme_on_secondary">#FFFFFF</color>
+    <color name="md_theme_background">#F8FFFE</color>
+    <color name="md_theme_surface">#FFFFFF</color>
+    <color name="md_theme_error">#BA1A1A</color>
+    <color name="md_theme_on_error">#FFFFFF</color>
+</resources>

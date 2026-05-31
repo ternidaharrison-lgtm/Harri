@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AQUA SMART IoT</string>
+    <string name="app_tagline">Smart Tilapia Monitoring System</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="full_name">Full Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="create_account">Create Account</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="sign_in_to_continue">Sign in to continue monitoring</string>
+
+    <!-- Validation -->
+    <string name="error_empty_name">Full name is required</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_empty_password">Password is required</string>
+    <string name="error_password_length">Password must be at least 8 characters</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_empty_device_name">Device name is required</string>
+    <string name="error_empty_device_id">Device ID is required</string>
+    <string name="error_invalid_ip">Please enter a valid IP address</string>
+    <string name="error_empty_api_key">API key is required</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard">Dashboard</string>
+    <string name="welcome_message">Welcome, %s!</string>
+    <string name="device_status">Device Status</string>
+    <string name="temperature_monitoring">Temperature Monitoring</string>
+    <string name="current_temperature">Current Temperature</string>
+    <string name="last_updated">Last Updated: %s</string>
+    <string name="no_device_connected">No device connected</string>
+    <string name="connect_device_prompt">Connect your ESP32 device to start monitoring</string>
+    <string name="online">Online</string>
+    <string name="offline">Offline</string>
+    <string name="refresh">Refresh</string>
+
+    <!-- Temperature Alerts -->
+    <string name="alert_too_cold">⚠️ Water Too Cold!</string>
+    <string name="alert_too_hot">⚠️ Water Too Hot!</string>
+    <string name="alert_normal">✅ Temperature Normal</string>
+    <string name="temp_below_24">Temperature below 24°C - Warning: Water Too Cold</string>
+    <string name="temp_above_32">Temperature above 32°C - Warning: Water Too Hot</string>
+
+    <!-- Device -->
+    <string name="connect_esp32">Connect ESP32</string>
+    <string name="device_name">Device Name</string>
+    <string name="device_id">Device ID</string>
+    <string name="ip_address">IP Address</string>
+    <string name="api_key">API Key</string>
+    <string name="connect_device">Connect Device</string>
+    <string name="device_connected">Device connected successfully!</string>
+    <string name="connecting">Connecting…</string>
+
+    <!-- History -->
+    <string name="temperature_history">Temperature History</string>
+    <string name="daily_average">Daily Average</string>
+    <string name="max_temperature">Max Temperature</string>
+    <string name="min_temperature">Min Temperature</string>
+    <string name="select_date">Select Date</string>
+    <string name="no_data_available">No data available for selected date</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="change_password">Change Password</string>
+    <string name="current_password">Current Password</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="devices_connected">Devices Connected</string>
+    <string name="profile_updated">Profile updated successfully!</string>
+    <string name="password_changed">Password changed successfully!</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_history">History</string>
+    <string name="nav_device">Device</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- General -->
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Confirm</string>
+    <string name="delete">Delete</string>
+    <string name="unit_celsius">°C</string>
+    <string name="tilapia_optimal_range">Optimal: 24°C – 32°C</string>
+</resources>
